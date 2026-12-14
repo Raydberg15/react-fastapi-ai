@@ -1,0 +1,106 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.uv-cache/
+.sonar/
+
+# Local data and databases
+data/*.duckdb
+data/*.duckdb.wal
+data/*.db
+data/flows-storage-fallback.json
+
+# Local-only overrides (e.g. LOCAL_DEV localUser) — do not commit PII
+settings.local.json
+
+# Node.js / React + Vite (frontend)
+node_modules/
+renderer/.npmrc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vite/
+*.local
+renderer/dist/
+
+# IDE and OS
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+.DS_Store
+/.vs
+
+.axet-code
+
+
+# graphify-axet
+.graphify/
+# ==========================================
+# Logs
+# ==========================================
+*.log
+logs/
+
+# ==========================================
+# TypeScript / Build cache
+# ==========================================
+*.tsbuildinfo
+.cache/
+coverage/
+
+# ==========================================
+# Python local databases
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# ==========================================
+# Local credentials and certificates
+# ==========================================
+*.pem
+*.p12
+*.pfx
+*.key
+
+# ==========================================
+# Local configuration
+# ==========================================
+.envrc
+settings.local.json
+app.settings.local.json
+
+# ==========================================
+# Local development tools
+# ==========================================
+**/.npmrc
+!.npmrc.example
